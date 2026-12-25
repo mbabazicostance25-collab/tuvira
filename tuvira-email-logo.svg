@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <g transform="translate(24 40) scale(3.75)">
+    <rect width="48" height="48" rx="12" fill="#125D5B"/>
+    <path d="M13 14h22M24 14v18" fill="none" stroke="#F7F5EE" stroke-width="3" stroke-linecap="round"/>
+    <path d="M24 32v4M16 36h16" fill="none" stroke="#8DCBC5" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="16" cy="36" r="2" fill="#8DCBC5"/>
+    <circle cx="24" cy="36" r="2" fill="#8DCBC5"/>
+    <circle cx="32" cy="36" r="2" fill="#8DCBC5"/>
+  </g>
+  <text x="238" y="145" fill="#183333" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-3">Tuvira</text>
+  <text x="244" y="198" fill="#668080" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="9">SOFTWARE</text>
+</svg>

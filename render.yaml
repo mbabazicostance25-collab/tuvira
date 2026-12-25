@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: tuvira
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
